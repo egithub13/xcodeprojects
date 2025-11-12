@@ -50,6 +50,9 @@ Icon?
 ._*
 .Spotlight-V100
 .Trashes
+swift-imported.plist
+*.xcuserstate
+
 
 # IDE-specific
 *.swp
