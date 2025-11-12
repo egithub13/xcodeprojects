@@ -1,0 +1,78 @@
+# =======================================
+# Xcode & macOS Git Ignore Template
+# =======================================
+
+# Build artifacts
+build/
+DerivedData/
+
+# User-specific settings
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xcuserstate
+
+# Xcode workspace & project settings
+# (Keep project files tracked unless you regenerate them dynamically)
+!*.xcodeproj/*
+!*.xcworkspace/*
+*.xcworkspace/xcuserdata/
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+Carthage/Checkouts/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# Archive and distribution
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE-specific
+*.swp
+*.swo
+*.xccheckout
+xcdebugger/
+.idea/
+.vscode/
+
+# Playground data
+timeline.xctimeline
+playground.xcworkspace
+
+# SwiftPM Xcode workspace (auto-generated)
+.xcodeproj/project.xcworkspace/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.lock
+*.bak
+*.orig
+*.swp
+
