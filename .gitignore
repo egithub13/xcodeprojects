@@ -52,7 +52,7 @@ Icon?
 .Trashes
 swift-imported.plist
 *.xcuserstate
-
+*.xcuserdatad
 
 # IDE-specific
 *.swp
